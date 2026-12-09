@@ -243,6 +243,12 @@
       "value_c": 5.5,
       "source_updated_text": "- Aktualisiert am 08.12.2026 um 11:12am -",
       "source_update_unchanged": false
+    },
+    {
+      "collected_at": "2026-12-09T21:57:13.676673+00:00",
+      "value_c": 5.6,
+      "source_updated_text": "- Aktualisiert am 09.12.2026 um 10:12pm -",
+      "source_update_unchanged": false
     }
   ]
 }

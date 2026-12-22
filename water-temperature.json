@@ -303,6 +303,12 @@
       "value_c": 5.5,
       "source_updated_text": "- Aktualisiert am 20.12.2026 um 09:12pm -",
       "source_update_unchanged": false
+    },
+    {
+      "collected_at": "2026-12-22T01:52:02.824589+00:00",
+      "value_c": 5.6,
+      "source_updated_text": "- Aktualisiert am 22.12.2026 um 02:12am -",
+      "source_update_unchanged": false
     }
   ]
 }

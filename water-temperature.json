@@ -333,6 +333,12 @@
       "value_c": 5.9,
       "source_updated_text": "- Aktualisiert am 26.12.2026 um 11:12pm -",
       "source_update_unchanged": false
+    },
+    {
+      "collected_at": "2026-12-28T00:03:52.385441+00:00",
+      "value_c": 6.0,
+      "source_updated_text": "- Aktualisiert am 28.12.2026 um 12:12am -",
+      "source_update_unchanged": false
     }
   ]
 }

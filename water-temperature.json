@@ -363,6 +363,12 @@
       "value_c": 6.1,
       "source_updated_text": "- Aktualisiert am 01.01.2027 um 08:12am -",
       "source_update_unchanged": false
+    },
+    {
+      "collected_at": "2027-01-02T10:12:34.651950+00:00",
+      "value_c": 5.7,
+      "source_updated_text": "- Aktualisiert am 02.01.2027 um 11:12am -",
+      "source_update_unchanged": false
     }
   ]
 }
